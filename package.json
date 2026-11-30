@@ -1,6 +1,6 @@
 {
   "name": "@virling/agentmem",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Local project memory for AI coding agents (Claude Code, Cursor, Codex) over MCP",
   "type": "module",
   "bin": {
