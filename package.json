@@ -1,7 +1,7 @@
 {
   "name": "@virling/agentmem",
   "version": "0.8.0",
-  "description": "Project-scoped local memory for AI coding agents over MCP",
+  "description": "Local project memory for AI coding agents (Claude Code, Cursor, Codex) over MCP",
   "type": "module",
   "bin": {
     "agentmem": "bin/agentmem.js"
@@ -19,7 +19,12 @@
     "memory",
     "claude-code",
     "cursor",
-    "ai-agents"
+    "ai-agents",
+    "claude",
+    "anthropic",
+    "mcp-server",
+    "codex",
+    "cli"
   ],
   "repository": {
     "type": "git",
